@@ -1,5 +1,5 @@
 # 100-Days-of-SwiftUI
-Daily projects and exercises from Paul Hudson's [100 Days of SwiftUI](https://hackingwithswift.com) (plus essential UIKit interoperability modules).
+Daily projects and exercises from Paul Hudson's [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) (plus essential [UIKit](https://www.hackingwithswift.com/100) interoperability modules such as stack views and tables).
 
 ---
 
