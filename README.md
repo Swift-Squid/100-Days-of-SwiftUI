@@ -7,5 +7,5 @@ Daily projects and exercises from Paul Hudson's [100 Days of SwiftUI](https://ww
 
 ### Days 1–14: Introduction to Swift
 - **[Day 1](./Day-001/Day_001.playground)** – Covered variables (`var`), constants (`let`), single and multi-line strings, string properties/methods (`.count`, `.lowercased()`, `.hasPrefix()`), integers (`Int`), floating-point numbers (`Double`), and Swift's type safety.
-- **[Day 2](./Day-002/Day_002.playground)** – Covered Booleans (`Bool`), toggling state (`!` and `.toggle()`), string concatenation (`+`), string interpolation (`\(...)`), and **[Checkpoint 1](./Day-002/Checkpoint_1.playground)** – built a Celsius-to-Fahrenheit temperature converter.
+- **[Day 2](./Day-002/Day_002.playground)** – Covered Booleans (`Bool`), toggling state (`!` and `.toggle()`), string concatenation (`+`), string interpolation (`\(...)`), and **[Checkpoint 1](./Day-002/Checkpoint_1.playground)** – Built a Celsius-to-Fahrenheit temperature converter.
 
